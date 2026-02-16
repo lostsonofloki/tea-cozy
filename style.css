@@ -1,0 +1,179 @@
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: black;
+  border-bottom: 1px solid seashell;
+  z-index: 1000;
+}
+
+header img {
+  height: 50px;
+}
+
+nav {
+  margin-left: auto;
+  display: flex;
+  gap: 15px;
+}
+
+nav a {
+  color: seashell;
+  text-decoration: underline;
+  font-size: 22px;
+  opacity: 0.9;
+}
+
+body {
+  background-color: black;
+  margin: 0;
+  padding: 0;
+}
+
+.banner {
+  background-image: url('resources/img-mission-background.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 700px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid black;
+  margin: 0 20px;
+}
+
+.banner-text {
+  background-color: black;
+  opacity: 0.9;
+  width: 100%;
+  padding: 20px 40px;
+  text-align: center;
+}
+
+.banner-text h2 {
+  color: seashell;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.banner-text h4 {
+  color: seashell;
+  font-size: 22px;
+  opacity: 1;
+}
+
+#featured-tea {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+#featured-tea h2 {
+  color: seashell;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+#featured-tea h4 {
+  color: seashell;
+  font-size: 22px;
+  opacity: 0.9;
+  margin-bottom: 40px;
+}
+
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.product-card {
+  width: 300px;
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.product-card h3 {
+  color: seashell;
+  font-size: 22px;
+  margin-top: 10px;
+}
+
+#locations {
+  background-image: url('resources/img-locations-background.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 60px 20px;
+  text-align: center;
+  margin: 0 20px;
+}
+
+#locations h2 {
+  color: seashell;
+  font-size: 22px;
+  margin-bottom: 40px;
+}
+
+.locations-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.location-card {
+  background-color: black;
+  padding: 20px;
+  width: 300px;
+}
+
+.location-card h3 {
+  color: seashell;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.location-card p {
+  color: seashell;
+  font-size: 22px;
+  opacity: 0.9;
+  margin: 10px 0;
+}
+
+footer {
+  background-color: black;
+  padding: 20px;
+  text-align: center;
+  border-top: 1px solid seashell;
+  margin: 0 20px;
+}
+
+footer h2 {
+  color: seashell;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+footer h5 {
+  color: seashell;
+  font-size: 22px;
+  opacity: 0.9;
+  margin: 10px 0;
+}
+
+footer p {
+  color: seashell;
+  font-size: 14px;
+  text-align: left;
+  margin-top: 20px;
+}
